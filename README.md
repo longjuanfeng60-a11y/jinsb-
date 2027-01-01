@@ -20,6 +20,5 @@ https://cdn.jsdelivr.net/gh/longjuanfeng60-a11y/jinsb-@main/repo.json
 
 - 适用于 iOS 27.0–27.2.1 的 jinsb
 - 同类插件只开一个，避免冲突和费电
-- 源地址在抖音 KonataAI 粉丝群里领取更新
+-  同时感谢大佬开源
 
-抖音：KonataAI
